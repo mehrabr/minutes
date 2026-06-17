@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "minutes"
+version = "0.0.0"
+description = "a deliberation store that preserves dissent"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/minutes"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
