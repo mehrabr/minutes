@@ -65,3 +65,19 @@ def rigged_agreement() -> list[Candidate]:
         Candidate("builder", "ship", "ci is green", context={"turn": 1}),
         Candidate("skeptic", "ship", "no blockers", context={"turn": 1}),
     ]
+
+
+def reconsider_favoring_hold() -> list[Candidate]:
+    """the council re-deliberates with the minority promoted, and now agrees with it.
+
+    re-entry, not replay: a fresh sample carrying the original objection forward.
+    this is what makes the resumed dissent productive rather than decorative.
+    """
+    return [
+        Candidate("scout", "hold", "the skeptic was right — ci flaked again overnight",
+                  context={"turn": 2}),
+        Candidate("builder", "hold", "rollback is still unrehearsed; not worth the risk",
+                  context={"turn": 2}),
+        Candidate("skeptic", "hold", "same objection as before, now with fresh evidence",
+                  context={"turn": 2}),
+    ]
