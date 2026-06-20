@@ -2,6 +2,8 @@
 
 a deliberation record for multi-agent reasoning.
 
+![minutes demo — the council chooses ship, the dissent (hold) is preserved, and re-entered it changes the decision](docs/demo.png)
+
 when a council of agents reasons through a decision, one position wins and the
 rest get discarded. the losing arguments — the dissent — are exactly what you
 want back later, when the winning position turns out wrong. minutes is the store
